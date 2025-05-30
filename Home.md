@@ -32,9 +32,3 @@ Docker wordt vaak gebruikt in combinatie met containerorkestratieplatforms zoals
 
 4. Platformonafhankelijke distributie
 Containers zorgen ervoor dat applicaties consistent draaien op verschillende besturingssystemen en infrastructuren, wat de portabiliteit en flexibiliteit verhoogt.
-
-Docker. (z.d.). Docker (software). Wikipedia. Geraadpleegd op 30 mei 2025, 
-van https://en.wikipedia.org/wiki/Docker_(software)
-
-Docker. (z.d.). Docker Overview. Docker Documentation. Geraadpleegd op 30 mei 2025,
-van https://docs.docker.com/get-started/docker-overview/
