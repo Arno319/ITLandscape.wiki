@@ -32,3 +32,68 @@ Docker wordt vaak gebruikt in combinatie met containerorkestratieplatforms zoals
 
 4. Platformonafhankelijke distributie
 Containers zorgen ervoor dat applicaties consistent draaien op verschillende besturingssystemen en infrastructuren, wat de portabiliteit en flexibiliteit verhoogt.
+
+_zie footer voor bron_
+
+
+
+# Installatie instructies 
+
+1. Download de Docker Desktop installer van de officiële website: (https://docs.docker.com/desktop/install/windows-install/)
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/f8660969-d541-4ea0-ad2a-63b6b63f8813)
+
+
+2. Dubbelklik de installer.exe
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/7d973e73-f900-4083-8c04-08514d93f9f9)
+
+
+3. Tijdens de installatie wordt gevraagd om WSL 2 of Hyper-V te selecteren als backend. Kies de optie die het beste bij jouw systeem past.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/8ac670fe-4bb3-44ca-813a-c9daa2655b5d)
+
+
+4. Volg de instructies op de install wizard
+
+
+5. Wanneer het geinstalleerd is kies je **close** en beïndig je het instalatie process
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/82ef5e67-c420-4ebb-9100-4ff97a727132)
+
+
+
+# Basiscommando's
+
+1. docker --version == Laat de geïnstalleerde Docker versie zien.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/758d1812-ed86-4156-8f49-204f2c053707)
+
+
+2. docker run -dp 80:80 docker/getting-started == dit start een container waarbij als je naar localhost zie je de tutorial voor docker en andere handige dingen.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/07591be1-a6e2-41fa-8695-3a63cd8d21c7)
+
+
+3. docker ps == Laat een lijst zien van alle actieve containers.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/806383c1-8984-4a25-9619-f99d6a86a18a)
+
+
+4. docker images == Toont alle gedownloade images op jouw systeem.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/5c724a10-83f8-4aa1-94d6-7476b177b142)
+
+
+5. docker stop container_id == Stopt een draaiende container.
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/081d07c7-7b3d-4e44-9daf-4914400f5a65)
+
+
+6. docker start container_id = start de container
+-------------------------------------------------------------------------------------------
+![image](https://github.com/user-attachments/assets/29d9e691-8689-45e8-9782-b14d778a6cce)
+
+
+
+# Dockerfile
