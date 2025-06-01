@@ -55,6 +55,7 @@ _zie footer voor bron_
 
 
 4. Volg de instructies op de install wizard
+-------------------------------------------------------------------------------------------
 
 
 5. Wanneer het geinstalleerd is kies je **close** en beïndig je het instalatie process
@@ -96,4 +97,31 @@ _zie footer voor bron_
 
 
 
-# Dockerfile
+# Wat is een dockerfile?
+
+Een Dockerfile is een tekstbestand met een reeks instructies die Docker gebruikt om een Docker-image te bouwen. Je kunt het zien als een recept of script waarin staat hoe een container-omgeving moet worden opgebouwd, inclusief:
+
+* Welk besturingssysteem gebruikt wordt
+
+* Welke software moet geïnstalleerd worden
+
+* Hoe je app moet starten
+
+--------------------------------------------------
+# 1. Gebruik een lichte Python-basisimage
+FROM python:3.9-slim
+
+# 2. Zet de werkdirectory in de container naar /app
+WORKDIR /app
+
+# 3. Kopieer het requirements-bestand (met dependencies) naar de container
+COPY requirements.txt .
+
+# 4. Installeer de vereiste Python-pakketten
+RUN pip install --no-cache-dir -r requirements.txt
+
+# 5. Kopieer de rest van de app-bestanden naar de container
+COPY . .
+
+# 6. Start de app via Python
+CMD ["python", "app.py"]
