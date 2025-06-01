@@ -1,0 +1,17 @@
+
+
+## wordpress
+
+Ik heb gekozen voor WordPress, het populairste CMS ter wereld. Het is eenvoudig op te zetten, uitbreidbaar met duizenden plugins en themas, en perfect geschikt voor het bouwen van een persoonlijke website of CV.
+
+WordPress gebruikt de Gutenberg-editor, een blok gebaseerde editor om inhoud visueel op te bouwen.
+
+Taal: WordPress is gebouwd in PHP, met MySQL als databasesysteem.
+
+Bekende gebruikers:
+
+The New Yorker
+
+TechCrunch
+
+Sony Music
