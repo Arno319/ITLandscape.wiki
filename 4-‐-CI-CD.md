@@ -11,48 +11,48 @@ Als de build en tests goed verlopen, kan de applicatie daarna automatisch uitger
 
 # Opzetten CI/CD pipeline
 
-### 1. Maak eerst een map waar je alles van je project in gaat.
+**1. Maak eerst een map waar je alles van je project in gaat.**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/75f53a51-fbb7-4416-bcd3-0aa1699cfe7e)
 
 
-### 2. Open de folder in visual studios
+**2. Open de folder in visual studios**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/8a6a38f5-f635-4349-83f6-ebf30cd15919)
 
 
-### 3. Ga naar je repository op github en dan naar settings en vervolgens actions onder security en dan new repository secret.
+**3. Ga naar je repository op github en dan naar settings en vervolgens actions onder security en dan new repository secret.**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/63f68974-371c-4e88-bf46-cd387eaf0694)
 
 
-### 4. Hier vul hier DOCKER_USERNAME en als secret je username
+**4. Hier vul hier DOCKER_USERNAME en als secret je username**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/d4c5dc97-e438-4bb1-b034-d8e41f646479)
 
 
-### 5. Doe dit ook voor je password
+**5. Doe dit ook voor je password**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/9ecddddb-d167-4907-a072-957aa04054d7)
 
 
-### 6. Nu gaan we de build.yml file aanmaken
+**6. Nu gaan we de build.yml file aanmaken**
 
 ***
 
 ![image](https://github.com/user-attachments/assets/3ddd225d-ed63-4d03-ae2e-70d7824a977d)
 
-### 7. zet nu deze code in de build.yml (pas de naam aan naar uw naam)
+**7. zet nu deze code in de build.yml (pas de naam aan naar uw naam)**
 name: Docker image
 
 on:
