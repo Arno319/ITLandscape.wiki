@@ -85,7 +85,7 @@ hierna gebruik je de volgende command.
 docker-compose up -d
 ![image](https://github.com/user-attachments/assets/039b6bff-3c51-4c4e-ace6-cf7e371f81b1)
 
-# Voorbeeld commandos
+## Voorbeeld commandos
 
 1. docker inspect mongodb == Geeft uitgebreide informatie (in JSON) over de container mongodb, zoals netwerk, volumes en configuratie.
 ----------------------------
@@ -102,6 +102,59 @@ docker-compose up -d
 
 
 5. docker rm mongodb == Verwijdert de container volledig.
+
+# Beheer
+
+## Basis acties
+
+### Back-ups
+
+1. docker exec mongodb mongodump --out /data/backup == Dit slaat de dump op in de container in /data/backup.
+> Daarna kun je die map kopiëren naar je host => docker cp mongodb:/data/backup ./backup
+
+
+2. back up terug zetten
+> Zet de back-up terug in de container:
+> > docker cp ./backup mongodb:/data/restore
+
+
+> Voer het restore-commando uit:
+> > docker exec mongodb mongorestore /data/restore
+
+### Schaalbaarheid
+
+Zet meerdere MongoDB-containers op met dezelfde replicasetnaam:
+
+> --replSet rs0 in je Docker Compose bestand
+
+Initialiseer de replica set vanuit één van de containers:
+
+> docker exec -it mongo1 mongosh
+> rs.initiate({ _id: "rs0", members: [ { _id: 0, host: "mongo1:27017" }, { _id: 1, host: "mongo2:27017" }, { _id: 2, host: "mongo3:27017" } ] })
+
+Voor sharding zet je een configserver, meerdere shards en een mongos-router op:
+
+dit gebeurt meestal via een uitgebreider Docker Compose bestand
+
+Schakel sharding in en wijs een shard key toe:
+
+> sh.enableSharding("databaseNaam")
+> sh.shardCollection("databaseNaam.collectieNaam", { sleutelveld: 1 })
+
+
+### Persistente opslag
+
+Definieer een volume in je Docker Compose-bestand:
+> volumes:  
+  > > mongodb_data:  
+
+> Koppel het volume aan de MongoDB-container:
+> > services:  
+  mongodb:  
+    image: mongo  
+    volumes:  
+          - mongodb_data:/data/db  
+
 
 
 
