@@ -100,7 +100,7 @@ jobs:
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
 
-### 8. nu openen we de termina en we veranderen deze naar een git bash terminal
+**8. nu openen we de termina en we veranderen deze naar een git bash terminal**
 > 1. git init
 > 2. git add . 
 > 3. git commit -m "repofix3"
