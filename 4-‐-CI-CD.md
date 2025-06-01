@@ -120,7 +120,7 @@ jobs:
 ![image](https://github.com/user-attachments/assets/49960688-6444-45cb-896e-eb7d59c2aaaa)
 
 
-### Voordelen
+# Voordelen
 
 Snellere ontwikkeling en levering
 > Doordat code automatisch wordt getest en gebouwd, kunnen nieuwe functies en verbeteringen sneller en vaker worden uitgerold.
