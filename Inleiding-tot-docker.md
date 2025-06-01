@@ -1,5 +1,3 @@
-# Inleiding tot docker
-
 ## Docker
 ---------------
 ### Wat is docker?
