@@ -118,3 +118,21 @@ jobs:
 ***
 
 ![image](https://github.com/user-attachments/assets/49960688-6444-45cb-896e-eb7d59c2aaaa)
+
+
+## Voordelen
+
+Snellere ontwikkeling en levering
+> Doordat code automatisch wordt getest en gebouwd, kunnen nieuwe functies en verbeteringen sneller en vaker worden uitgerold.
+
+Minder fouten in productie
+> Automatische tests helpen om bugs vroeg te vinden, waardoor je minder problemen krijgt nadat de software live gaat.
+
+Consistente kwaliteit
+> Elke wijziging doorloopt dezelfde geautomatiseerde stappen, wat zorgt voor een stabiele en betrouwbare codebasis.
+
+Betere samenwerking
+> Ontwikkelaars kunnen tegelijkertijd werken zonder dat ze elkaars werk breken, omdat integraties en tests continu gebeuren.
+
+Automatisering vermindert handmatig werk
+> Veel tijdrovende taken zoals testen, bouwen en deployen gebeuren automatisch, zodat teams zich op belangrijkere zaken kunnen richten.
