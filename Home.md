@@ -108,20 +108,20 @@ Een Dockerfile is een tekstbestand met een reeks instructies die Docker gebruikt
 * Hoe je app moet starten
 
 --------------------------------------------------
-# 1. Gebruik een lichte Python-basisimage
+1. Gebruik een lichte Python-basisimage
 FROM python:3.9-slim
 
-# 2. Zet de werkdirectory in de container naar /app
+2. Zet de werkdirectory in de container naar /app
 WORKDIR /app
 
-# 3. Kopieer het requirements-bestand (met dependencies) naar de container
+3. Kopieer het requirements-bestand (met dependencies) naar de container
 COPY requirements.txt .
 
-# 4. Installeer de vereiste Python-pakketten
+4. Installeer de vereiste Python-pakketten
 RUN pip install --no-cache-dir -r requirements.txt
 
-# 5. Kopieer de rest van de app-bestanden naar de container
+5. Kopieer de rest van de app-bestanden naar de container
 COPY . .
 
-# 6. Start de app via Python
+6. Start de app via Python
 CMD ["python", "app.py"]
