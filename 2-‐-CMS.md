@@ -15,3 +15,27 @@ The New Yorker
 TechCrunch
 
 Sony Music
+
+## setup
+
+1 - Maak een map aan voor de compose.yml file
+***
+
+
+
+
+2 - Maak vervolgens een text bestand en noem dit colpose.yml
+
+***
+
+
+
+
+
+
+
+
+
+***
+
+***
