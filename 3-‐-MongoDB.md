@@ -31,7 +31,7 @@ Door de flexibele data-opslag kun je allerlei verschillende soorten content (art
 
 1. Maak een docker-compose.yml file aan met de volgende code
 ---------------------------------------------
-version: '3.8'
+```version: '3.8'
 
 services:
 
@@ -69,7 +69,7 @@ services:
 
 volumes:
   mongo-data:
-
+```
 
 2. Open de command prompt
 ----------------------------
@@ -88,8 +88,6 @@ docker-compose up -d
 ## Voorbeeld commandos
 
 1. docker inspect mongodb == Geeft uitgebreide informatie (in JSON) over de container mongodb, zoals netwerk, volumes en configuratie.
-----------------------------
-![image](https://github.com/user-attachments/assets/2dec64b0-3343-4981-ae00-ef1cbdc3a654)
 
 
 2. docker start mongodb == Start een bestaande MongoDB-container
@@ -109,8 +107,11 @@ docker-compose up -d
 
 ### Back-ups
 
+
 1. docker exec mongodb mongodump --out /data/backup == Dit slaat de dump op in de container in /data/backup.
 > Daarna kun je die map kopiëren naar je host => docker cp mongodb:/data/backup ./backup
+
+***
 
 
 2. back up terug zetten
@@ -121,7 +122,14 @@ docker-compose up -d
 > Voer het restore-commando uit:
 > > docker exec mongodb mongorestore /data/restore
 
+
+
+***
+
 ### Schaalbaarheid
+
+***
+
 
 Zet meerdere MongoDB-containers op met dezelfde replicasetnaam:
 
@@ -142,7 +150,11 @@ Schakel sharding in en wijs een shard key toe:
 > sh.shardCollection("databaseNaam.collectieNaam", { sleutelveld: 1 })
 
 
+***
+
 ### Persistente opslag
+
+***
 
 Definieer een volume in je Docker Compose-bestand:
 > volumes:  
