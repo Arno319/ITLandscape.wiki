@@ -29,10 +29,11 @@ Sony Music
 ***
 <img width="621" height="636" alt="image" src="https://github.com/user-attachments/assets/e44a136a-7d91-452e-9bcc-5925d2860604" />
 
+
 3 - Zet er daarna deze coder er in
 
 ***
-services:
+`services:
   db:
     image: mysql
     environment:
@@ -57,9 +58,7 @@ services:
 
 volumes:
   wordpress:
-  db:
-
-
+  db:`
 
 
 
