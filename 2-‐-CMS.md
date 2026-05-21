@@ -84,39 +84,44 @@ Dit opend de console direct in de map.
 ***
 
 <img width="980" height="517" alt="image" src="https://github.com/user-attachments/assets/da702ca3-6432-48f8-8f50-51d90321da38" />
-<img width="1920" height="1037" alt="image" src="https://github.com/user-attachments/assets/e6bd54b6-c183-4146-96c1-d6107c8f0857" />
+<img width="1920" height="700" alt="image" src="https://github.com/user-attachments/assets/e6bd54b6-c183-4146-96c1-d6107c8f0857" />
 
 7 - ga naar je browser en typ in localhost:8080 of de port die je hebt ingesteld in de compose.yml file
 
 ***
 
-<img width="1914" height="995" alt="image" src="https://github.com/user-attachments/assets/ccea36bc-247e-46ac-adfd-1db948aa8616" />
+<img width="1914" height="700" alt="image" src="https://github.com/user-attachments/assets/ccea36bc-247e-46ac-adfd-1db948aa8616" />
 
 8 - Vervolgens vul je de nodige info in en klik je op install wordpress
 
 ***
 het vakje search engine visabillity moet niet aangevinkt worden als je alleen op localhost gaat werken.
 
-<img width="1914" height="994" alt="image" src="https://github.com/user-attachments/assets/ba057d38-e2a8-469e-9b95-20dc8e097aa5" />
+<img width="1914" height="700" alt="image" src="https://github.com/user-attachments/assets/ba057d38-e2a8-469e-9b95-20dc8e097aa5" />
 
 9 - Eens dat het geinstalleerd is krijg je normaal dit beeld
 
 ***
 
-<img width="1918" height="991" alt="image" src="https://github.com/user-attachments/assets/88c8dec4-0e7e-4ed6-801e-dfb42770fe09" />
+<img width="1918" height="700" alt="image" src="https://github.com/user-attachments/assets/88c8dec4-0e7e-4ed6-801e-dfb42770fe09" />
 
 als je wilt inloggen klik je links beneden op "Log In".
+
 Of ga naar http://localhost:8080/wp-login.php
 
 ## Mijn cv pagina
 
+1 - Ga eerst naar "Pages" in de sidebar
 
+***
 
+<img width="1904" height="700" alt="Screenshot 2026-05-21 165111" src="https://github.com/user-attachments/assets/0bd7f5ac-3424-4798-ade5-b67df38beeff" />
 
+2 - Klik op "Add Page"
 
+***
 
-
-
+<img width="1920" height="700" alt="Screenshot 2026-05-21 165352" src="https://github.com/user-attachments/assets/5d289a92-170d-48df-a604-de113f611256" />
 
 
 
