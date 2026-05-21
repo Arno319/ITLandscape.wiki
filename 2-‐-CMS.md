@@ -20,18 +20,18 @@ Bekende gebruikers:
 ## Setup
 
 
-1 - Maak een map aan voor de compose.yml file
+#1 - Maak een map aan voor de compose.yml file
 
 ***
 <img width="591" height="601" alt="image" src="https://github.com/user-attachments/assets/d3c848e6-e44d-4eac-93ea-98c6f911e472" />
 
-2 - Maak vervolgens een text bestand en noem dit colpose.yml
+#2 - Maak vervolgens een text bestand en noem dit colpose.yml
 
 ***
 <img width="621" height="636" alt="image" src="https://github.com/user-attachments/assets/e44a136a-7d91-452e-9bcc-5925d2860604" />
 
 
-3 - Zet er daarna deze code er in
+#3 - Zet er daarna deze code er in
 
 ***
 
@@ -64,7 +64,7 @@ volumes:
   db:
 ```
 
-4 - Ga nu naar de map waar de compose.yml file staat en type cmd in de adresbalk cmd
+#4 - Ga nu naar de map waar de compose.yml file staat en type cmd in de adresbalk cmd
 
 ***
 Dit opend de console direct in de map.
@@ -73,33 +73,33 @@ Dit opend de console direct in de map.
 <img width="1262" height="672" alt="image" src="https://github.com/user-attachments/assets/8c1e858d-b7b5-4f40-9278-33c637b9025d" />
 <img width="973" height="505" alt="image" src="https://github.com/user-attachments/assets/12d5ab18-db99-4460-8d2c-eae0ec70389d" />
 
-5 - type docker compose up in de console
+#5 - type docker compose up in de console
 
 ***
 
 <img width="971" height="499" alt="image" src="https://github.com/user-attachments/assets/2463e3f5-d51b-4c6c-a0ab-bcea16dc19c5" />
 
-6 - typ v om naar docker desktop te gaan om te checken of alles werkt
+#6 - typ v om naar docker desktop te gaan om te checken of alles werkt
 
 ***
 
 <img width="980" height="517" alt="image" src="https://github.com/user-attachments/assets/da702ca3-6432-48f8-8f50-51d90321da38" />
 <img width="1920" height="700" alt="image" src="https://github.com/user-attachments/assets/e6bd54b6-c183-4146-96c1-d6107c8f0857" />
 
-7 - ga naar je browser en typ in localhost:8080 of de port die je hebt ingesteld in de compose.yml file
+#7 - ga naar je browser en typ in localhost:8080 of de port die je hebt ingesteld in de compose.yml file
 
 ***
 
 <img width="1914" height="700" alt="image" src="https://github.com/user-attachments/assets/ccea36bc-247e-46ac-adfd-1db948aa8616" />
 
-8 - Vervolgens vul je de nodige info in en klik je op install wordpress
+#8 - Vervolgens vul je de nodige info in en klik je op install wordpress
 
 ***
 het vakje search engine visabillity moet niet aangevinkt worden als je alleen op localhost gaat werken.
 
 <img width="1914" height="700" alt="image" src="https://github.com/user-attachments/assets/ba057d38-e2a8-469e-9b95-20dc8e097aa5" />
 
-9 - Eens dat het geinstalleerd is krijg je normaal dit beeld
+#9 - Eens dat het geinstalleerd is krijg je normaal dit beeld
 
 ***
 
@@ -113,7 +113,7 @@ Of ga naar http://localhost:8080/wp-login.php
 
 ## Mijn cv pagina
 
-1 - Ga eerst naar "Pages" in de sidebar
+#1 - Ga eerst naar "Pages" in de sidebar
 
 ***
 
@@ -121,13 +121,13 @@ Of ga naar http://localhost:8080/wp-login.php
 
 
 
-2 - Klik op "Add Page"
+#2 - Klik op "Add Page"
 
 ***
 
 <img width="1920" height="700" alt="Screenshot 2026-05-21 165352" src="https://github.com/user-attachments/assets/5d289a92-170d-48df-a604-de113f611256" />
 
-3 - Lijn toevoegen
+#3 - Lijn toevoegen
 
 ***
 
@@ -137,7 +137,7 @@ Dit doe je door op de plus te duwen en dit op te zoeken.
 
 
 
-4 - Datum toevoegen
+#4 - Datum toevoegen
 
 ***
 
@@ -147,7 +147,7 @@ Dit doe je ook door op de plus te duwen en het op te zoeken.
 
 
 
-5 - Row toevoegen
+#5 - Row toevoegen
 
 ***
 
@@ -156,7 +156,7 @@ Dit heb ik gedaan om 2 datums naast elkaar te kunnen zetten om de duratie te lat
 
 
 
-6 - List toevoegen
+#6 - List toevoegen
 
 ***
 
@@ -164,7 +164,7 @@ Dit heb ik gedaan om 2 datums naast elkaar te kunnen zetten om de duratie te lat
 <img width="1921" height="700" alt="image" src="https://github.com/user-attachments/assets/8092022c-6674-4fa9-9464-6b14d7f64beb" />
 
 
-7 - Duplicate
+#7 - Duplicate
 
 ***
 Ik heb de datum en lijst geduplicate en deze dan onder de andere tekst gezet.
