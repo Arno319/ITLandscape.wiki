@@ -29,6 +29,35 @@ Sony Music
 ***
 <img width="621" height="636" alt="image" src="https://github.com/user-attachments/assets/e44a136a-7d91-452e-9bcc-5925d2860604" />
 
+3 - Zet er daarna deze coder er in
+
+***
+services:
+  db:
+    image: mysql
+    environment:
+      MYSQL_DATABASE: wordpress_db
+      MYSQL_USER: db_user
+      MYSQL_PASSWORD: db_user_pass
+      MYSQL_ROOT_PASSWORD: securepassword
+    volumes:
+      - db:/var/lib/mysql
+
+  wordpress:
+    image: wordpress
+    ports:
+      - 8080:80
+    environment:
+      WORDPRESS_DB_HOST: db
+      WORDPRESS_DB_NAME: wordpress_db
+      WORDPRESS_DB_USER: db_user
+      WORDPRESS_DB_PASSWORD: db_user_pass
+    volumes:
+      - wordpress:/var/www/html
+
+volumes:
+  wordpress:
+  db:
 
 
 
