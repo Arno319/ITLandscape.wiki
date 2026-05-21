@@ -109,6 +109,8 @@ als je wilt inloggen klik je links beneden op "Log In".
 
 Of ga naar http://localhost:8080/wp-login.php
 
+
+
 ## Mijn cv pagina
 
 1 - Ga eerst naar "Pages" in de sidebar
@@ -117,16 +119,58 @@ Of ga naar http://localhost:8080/wp-login.php
 
 <img width="1904" height="700" alt="Screenshot 2026-05-21 165111" src="https://github.com/user-attachments/assets/0bd7f5ac-3424-4798-ade5-b67df38beeff" />
 
+
+
 2 - Klik op "Add Page"
 
 ***
 
 <img width="1920" height="700" alt="Screenshot 2026-05-21 165352" src="https://github.com/user-attachments/assets/5d289a92-170d-48df-a604-de113f611256" />
 
+3 - Lijn toevoegen
+
+***
+
+Dit doe je door op de plus te duwen en dit op te zoeken.
+
+<img width="1916" height="700" alt="image" src="https://github.com/user-attachments/assets/540eb31c-f7e5-41b6-a50b-4251472d6256" />
 
 
 
+4 - Datum toevoegen
 
+***
+
+Dit doe je ook door op de plus te duwen en het op te zoeken.
+
+<img width="1919" height="700" alt="image" src="https://github.com/user-attachments/assets/caeba384-7422-4d2d-b678-cceb8ccf313c" />
+
+
+
+5 - Row toevoegen
+
+***
+
+Dit heb ik gedaan om 2 datums naast elkaar te kunnen zetten om de duratie te laten zien.
+<img width="1922" height="700" alt="image" src="https://github.com/user-attachments/assets/efbe9d27-4516-4df5-ad97-15e3d6afe7e1" />
+
+
+
+6 - List toevoegen
+
+***
+
+
+<img width="1921" height="700" alt="image" src="https://github.com/user-attachments/assets/8092022c-6674-4fa9-9464-6b14d7f64beb" />
+
+
+7 - Duplicate
+
+***
+Ik heb de datum en lijst geduplicate en deze dan onder de andere tekst gezet.
+Dit doe je door een blok aan te klikken en op duplicate te duwen en vervolgens de pijltje te gebruiken om deze naat beneden te doen
+
+<img width="1918" height="700" alt="image" src="https://github.com/user-attachments/assets/4987b079-4b0f-428d-8452-fd91a9327642" />
 
 
 
