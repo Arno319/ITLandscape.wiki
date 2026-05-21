@@ -17,7 +17,7 @@ Bekende gebruikers:
 - Sony Music
 
 
-## Setup
+# Setup
 
 
 1 - Maak een map aan voor de compose.yml file
@@ -109,7 +109,10 @@ als je wilt inloggen klik je links beneden op "Log In".
 
 Of ga naar http://localhost:8080/wp-login.php
 
-
+## Hulp Links
+https://wordpress.org/documentation/
+https://hub.docker.com/_/wordpress
+https://developer.wordpress.org/
 
 # Mijn cv pagina
 
