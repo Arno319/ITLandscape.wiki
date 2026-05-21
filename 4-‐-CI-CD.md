@@ -53,6 +53,7 @@ Als de build en tests goed verlopen, kan de applicatie daarna automatisch uitger
 ![image](https://github.com/user-attachments/assets/3ddd225d-ed63-4d03-ae2e-70d7824a977d)
 
 **7. zet nu deze code in de build.yml (pas de naam aan naar uw naam)**
+```
 name: Docker image
 
 on:
@@ -99,7 +100,7 @@ jobs:
           push: true
           tags: ${{ steps.meta.outputs.tags }}
           labels: ${{ steps.meta.outputs.labels }}
-
+```
 **8. nu openen we de termina en we veranderen deze naar een git bash terminal**
 > 1. git init
 > 2. git add . 
