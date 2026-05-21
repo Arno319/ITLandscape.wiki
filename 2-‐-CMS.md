@@ -33,7 +33,7 @@ Sony Music
 3 - Zet er daarna deze code er in
 
 ***
-`
+``
 services:
   db:
     image: mysql
@@ -60,7 +60,7 @@ services:
 volumes:
   wordpress:
   db:
-`
+``
 
 
 
