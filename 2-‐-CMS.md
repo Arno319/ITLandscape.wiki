@@ -27,6 +27,7 @@ Sony Music
 2 - Maak vervolgens een text bestand en noem dit colpose.yml
 
 ***
+<img width="621" height="636" alt="image" src="https://github.com/user-attachments/assets/e44a136a-7d91-452e-9bcc-5925d2860604" />
 
 
 
@@ -34,8 +35,3 @@ Sony Music
 
 
 
-
-
-***
-
-***
