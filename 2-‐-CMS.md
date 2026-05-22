@@ -175,9 +175,7 @@ Dit doe je door een blok aan te klikken en op duplicate te duwen en vervolgens d
 
 <img width="1918" height="600" alt="image" src="https://github.com/user-attachments/assets/4987b079-4b0f-428d-8452-fd91a9327642" />
 
-8 - Ervaring en Opleiding
-
-ik heb de vorige stappen herhaald voor al mijn ervaring en opleiding er in te zetten
+# Eindresultaat
 
 <img width="1923" height="600" alt="Screenshot 2026-05-21 184415" src="https://github.com/user-attachments/assets/c38a5cf0-9504-42f3-8c46-4c6d4a4bb2bf" />
 
