@@ -165,77 +165,77 @@ services:
 ```
 mongodb:
 ```
-De naam van de eerste service. Docker Compose gebruikt deze naam ook als hostnaam op het interne netwerk.
+> De naam van de eerste service. Docker Compose gebruikt deze naam ook als hostnaam op het interne netwerk.
 
 ```
 image: mongo:latest
 ```
-Gebruikt de officiële MongoDB image van Docker Hub, altijd de nieuwste versie (latest).
+> Gebruikt de officiële MongoDB image van Docker Hub, altijd de nieuwste versie (latest).
 
 ```
 container_name: mongodb
 ```
-Geeft de container een vaste naam in plaats van een automatisch gegenereerde naam.
+> Geeft de container een vaste naam in plaats van een automatisch gegenereerde naam.
 
 ```
 restart: unless-stopped
 ```
-De container herstart automatisch bij een crash of na reboot van het systeem — tenzij je hem zelf manueel stopt.
+> De container herstart automatisch bij een crash of na reboot van het systeem — tenzij je hem zelf manueel stopt.
 
 ```
 ports:
   - "27017:27017"
 ```
-Mapt poort 27017 van de container naar poort 27017 op je computer. Zo kan je van buitenaf verbinden met MongoDB (bv. via mongosh of een applicatie).
+> Mapt poort 27017 van de container naar poort 27017 op je computer. Zo kan je van buitenaf verbinden met MongoDB (bv. via mongosh of een applicatie).
 
 ```
 volumes:
     - mongo-data:/data/db
 ```
-Koppelt het named volume mongo-data aan de map /data/db in de container. Daar slaat MongoDB alle data op. Zo blijft je data bewaard als de container herstart of verwijderd wordt.
+> Koppelt het named volume mongo-data aan de map /data/db in de container. Daar slaat MongoDB alle data op. Zo blijft je data bewaard als de container herstart of verwijderd wordt.
 
 ```
 mongo-express:
 ```
-De tweede service: de webgebaseerde beheerinterface voor MongoDB.
+> De tweede service: de webgebaseerde beheerinterface voor MongoDB.
 
 ```
 image: mongo-express:latest
 ```
-Gebruikt de officiële Mongo Express image van Docker Hub.
+> Gebruikt de officiële Mongo Express image van Docker Hub.
 
 ```
 container_name: mongo-express
 ```
-Geeft deze container de vaste naam mongo-express.
+> Geeft deze container de vaste naam mongo-express.
 
 ```
 restart: unless-stopped
 ```
-Zelfde als bij MongoDB: herstart automatisch tenzij manueel gestopt.
+> Zelfde als bij MongoDB: herstart automatisch tenzij manueel gestopt.
 
 ```
 ports:
     - "8081:8081"
 ```
-Mapt poort 8081 van de container naar poort 8081 op je computer. Je bereikt Mongo Express via http://localhost:8081/.
+> Mapt poort 8081 van de container naar poort 8081 op je computer. Je bereikt Mongo Express via http://localhost:8081/.
 
 ```
 environment:
       - ME_CONFIG_MONGODB_SERVER=mongodb
 ```
-Vertelt Mongo Express op welke server MongoDB draait. De waarde mongodb verwijst naar de naam van de eerste service — Docker Compose zorgt ervoor dat containers elkaar via servicenaam kunnen bereiken.
+> Vertelt Mongo Express op welke server MongoDB draait. De waarde mongodb verwijst naar de naam van de eerste service — Docker Compose zorgt ervoor dat containers elkaar via servicenaam kunnen bereiken.
 
 ```
 - ME_CONFIG_MONGODB_PORT=27017
 ```
-Vertelt Mongo Express op welke poort MongoDB luistert.
+> Vertelt Mongo Express op welke poort MongoDB luistert.
 
 ```
 volumes:
   mongo-data:
 ```
-Declareert het named volume mongo-data. Docker beheert dit volume zelf en zorgt dat de data op de host bewaard blijft, los van de container.
+> Declareert het named volume mongo-data. Docker beheert dit volume zelf en zorgt dat de data op de host bewaard blijft, los van de container.
 
 
 
